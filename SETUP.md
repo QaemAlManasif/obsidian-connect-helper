@@ -1,5 +1,7 @@
 # Set up Obsidian Connect with the Obsidian Connect Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/obsidian-connect-setup](https://qaemdev.com/guides/obsidian-connect-setup)**.
+
 Obsidian Connect puts your Obsidian vault on the XENEON EDGE: today's note with its tasks, what's due, your bookmarks, recent notes, tags and the days you wrote. It reads your vault straight from its folder on your PC through the Obsidian Connect Helper, a free app for your PC. There's no sign-in, no Obsidian plugin and no key to paste.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.

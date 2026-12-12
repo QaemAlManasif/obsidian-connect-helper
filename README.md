@@ -27,4 +27,8 @@ Settings > Apps > Installed apps > **Obsidian Connect Helper** > Uninstall. Its 
 
 ## Support
 
-[Setup guide](SETUP.md)
+- **Setup guide:** [qaemdev.com/guides/obsidian-connect-setup](https://qaemdev.com/guides/obsidian-connect-setup)
+- **Product page:** [qaemdev.com/products/obsidian-connect](https://qaemdev.com/products/obsidian-connect)
+- **Help:** [qaemdev.com/support](https://qaemdev.com/support)
+
+A copy of the setup guide is also in [SETUP.md](SETUP.md).
